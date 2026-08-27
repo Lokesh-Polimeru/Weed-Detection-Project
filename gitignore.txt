@@ -1,0 +1,19 @@
+# Datasets & training artifacts
+weed_dataset/
+runs/
+weed_project/
+weed_project_test/
+*.pt
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
